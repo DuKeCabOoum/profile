@@ -82,11 +82,12 @@ img {
 }
 
 .logo_lien {
-  color: rgb(118, 37, 37);
+  color: rgba(255, 100, 149, 0.667);
   font-size: 3rem;
   transition: transform .2s ease, color .2s ease;
 }
-.logo_lien:hover { color: rgb(165, 85, 85); transform: scale(1.1); }
+.logo_lien:hover { color: rgb(165, 85, 85); transform: scale(1.1);
+}
 
 ul {
   list-style-type: none;
